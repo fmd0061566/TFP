@@ -1,0 +1,3 @@
+algoritmo,n_exacto,encontrados_fusion,RNI_fus,HV_fus,GD_fus,RNI_corrida,HV_corrida,GD_corrida,exactos_por_corrida,tiempo_s
+SSA,17,17,1.000,1.0000,0.00000,0.684±0.155,0.9796±0.0163,0.01586±0.01866,11.6,12.8
+NSGA-II,17,17,1.000,1.0000,0.00000,0.485±0.261,0.9435±0.0474,0.03507±0.02826,8.2,12.5

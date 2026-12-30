@@ -1,0 +1,2018 @@
+{
+ "regla_compat": "strict",
+ "cap_guia": 4,
+ "cap_corr": 3,
+ "cap_corr_apoyo": 12,
+ "apoyo_en_f2": true,
+ "w_guia": 1.0,
+ "w_corr": 0.5,
+ "ppa_promedio_imputado": 5.395,
+ "tam_min": 2,
+ "tam_max": 3,
+ "min_practica": 2,
+ "proyectos": [
+  133,
+  134,
+  135,
+  136,
+  141,
+  142,
+  143,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  152,
+  153,
+  155,
+  156,
+  157,
+  158,
+  159,
+  161,
+  162,
+  164,
+  165,
+  167,
+  195,
+  196,
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205
+ ],
+ "tutores": [
+  {
+   "id": "T01",
+   "tipo": "PLANTA",
+   "esp": "DATA_SCIENCE"
+  },
+  {
+   "id": "T02",
+   "tipo": "PLANTA",
+   "esp": "CYBERSECURITY"
+  },
+  {
+   "id": "T03",
+   "tipo": "PLANTA",
+   "esp": "SOFTWARE_DEVELOPMENT"
+  },
+  {
+   "id": "T04",
+   "tipo": "PLANTA",
+   "esp": "SOFTWARE_DEVELOPMENT"
+  },
+  {
+   "id": "T05",
+   "tipo": "PLANTA",
+   "esp": "SOFTWARE_DEVELOPMENT"
+  },
+  {
+   "id": "T06",
+   "tipo": "APOYO",
+   "esp": "NONE"
+  },
+  {
+   "id": "T07",
+   "tipo": "PLANTA",
+   "esp": "SOFTWARE_DEVELOPMENT"
+  },
+  {
+   "id": "T08",
+   "tipo": "PLANTA",
+   "esp": "SOFTWARE_DEVELOPMENT"
+  },
+  {
+   "id": "T09",
+   "tipo": "PLANTA",
+   "esp": "DATA_SCIENCE"
+  },
+  {
+   "id": "T10",
+   "tipo": "PLANTA",
+   "esp": "SOFTWARE_DEVELOPMENT"
+  },
+  {
+   "id": "T11",
+   "tipo": "PLANTA",
+   "esp": "SOFTWARE_DEVELOPMENT"
+  },
+  {
+   "id": "T12",
+   "tipo": "PLANTA",
+   "esp": "DATA_SCIENCE"
+  },
+  {
+   "id": "T13",
+   "tipo": "PLANTA",
+   "esp": "SOFTWARE_DEVELOPMENT"
+  }
+ ],
+ "guia_ok": {
+  "133": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "134": [
+   "T01",
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T09",
+   "T10",
+   "T11",
+   "T12",
+   "T13"
+  ],
+  "135": [
+   "T02"
+  ],
+  "136": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "141": [
+   "T02"
+  ],
+  "142": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "143": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "145": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "146": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "147": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "148": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "149": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "150": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "152": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "153": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "155": [
+   "T02",
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "156": [
+   "T02",
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "157": [
+   "T01",
+   "T02",
+   "T09",
+   "T12"
+  ],
+  "158": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "159": [
+   "T01",
+   "T09",
+   "T12"
+  ],
+  "161": [
+   "T01",
+   "T09",
+   "T12"
+  ],
+  "162": [
+   "T01",
+   "T09",
+   "T12"
+  ],
+  "164": [
+   "T01",
+   "T02",
+   "T09",
+   "T12"
+  ],
+  "165": [
+   "T01",
+   "T02",
+   "T09",
+   "T12"
+  ],
+  "167": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "195": [
+   "T02"
+  ],
+  "196": [
+   "T02",
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "197": [
+   "T01",
+   "T09",
+   "T12"
+  ],
+  "198": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "199": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "200": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "201": [
+   "T03",
+   "T04",
+   "T05",
+   "T07",
+   "T08",
+   "T10",
+   "T11",
+   "T13"
+  ],
+  "202": [
+   "T01",
+   "T09",
+   "T12"
+  ],
+  "203": [
+   "T01",
+   "T02",
+   "T09",
+   "T12"
+  ],
+  "204": [
+   "T01",
+   "T02",
+   "T09",
+   "T12"
+  ],
+  "205": [
+   "T01",
+   "T02",
+   "T09",
+   "T12"
+  ]
+ },
+ "actual": {
+  "guia": {
+   "133": "T02",
+   "134": "T02",
+   "135": "T02",
+   "136": "T08",
+   "141": "T09",
+   "142": "T07",
+   "143": "T10",
+   "145": "T04",
+   "146": "T04",
+   "147": "T05",
+   "148": "T03",
+   "149": "T10",
+   "150": "T03",
+   "152": "T01",
+   "153": "T02",
+   "155": "T01",
+   "156": "T12",
+   "157": "T05",
+   "158": "T13",
+   "159": "T02",
+   "161": "T12",
+   "162": "T09",
+   "164": "T03",
+   "165": "T08",
+   "167": "T13",
+   "195": "T12",
+   "196": "T01",
+   "197": "T07",
+   "198": "T04",
+   "199": "T07",
+   "200": "T13",
+   "201": "T10",
+   "202": "T09",
+   "203": "T11",
+   "204": "T11",
+   "205": "T08"
+  },
+  "corrector": {
+   "133": "T09",
+   "134": "T06",
+   "135": "T06",
+   "136": "T06",
+   "141": "T03",
+   "142": "T06",
+   "143": "T13",
+   "145": "T08",
+   "146": "T03",
+   "147": "T06",
+   "148": "T04",
+   "149": "T06",
+   "150": "T06",
+   "152": "T05",
+   "153": "T12",
+   "155": "T06",
+   "156": "T06",
+   "157": "T08",
+   "158": "T02",
+   "159": "T13",
+   "161": "T02",
+   "162": "T12",
+   "164": "T05",
+   "165": "T05",
+   "167": "T09",
+   "195": "T13",
+   "196": "T06",
+   "197": "T02",
+   "198": "T08",
+   "199": "T12",
+   "200": "T06",
+   "201": "T09",
+   "202": "T03",
+   "203": "T04",
+   "204": "T04",
+   "205": "T06"
+  }
+ },
+ "estudiantes": [
+  {
+   "id": "E001",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 1,
+   "actual": 146,
+   "prefs": [
+    146,
+    148,
+    141
+   ]
+  },
+  {
+   "id": "E002",
+   "carrera": "ICCI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 1,
+   "actual": 146,
+   "prefs": [
+    196,
+    143,
+    165
+   ]
+  },
+  {
+   "id": "E003",
+   "carrera": "ICI",
+   "ppa": 5.1,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6833,
+   "theta": 0.3167,
+   "fijado": 0,
+   "actual": 146,
+   "prefs": [
+    195,
+    196
+   ]
+  },
+  {
+   "id": "E004",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 1,
+   "actual": 155,
+   "prefs": []
+  },
+  {
+   "id": "E005",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 155,
+   "prefs": []
+  },
+  {
+   "id": "E006",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 155,
+   "prefs": [
+    195,
+    136,
+    148
+   ]
+  },
+  {
+   "id": "E007",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 150,
+   "prefs": [
+    196
+   ]
+  },
+  {
+   "id": "E008",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 150,
+   "prefs": [
+    141,
+    134
+   ]
+  },
+  {
+   "id": "E009",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 150,
+   "prefs": [
+    148,
+    135
+   ]
+  },
+  {
+   "id": "E010",
+   "carrera": "ITI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 164,
+   "prefs": [
+    199,
+    142,
+    150
+   ]
+  },
+  {
+   "id": "E011",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 1,
+   "actual": 164,
+   "prefs": [
+    196
+   ]
+  },
+  {
+   "id": "E012",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 164,
+   "prefs": [
+    136,
+    195
+   ]
+  },
+  {
+   "id": "E013",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 200,
+   "prefs": [
+    157,
+    164,
+    196
+   ]
+  },
+  {
+   "id": "E014",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 1,
+   "actual": 200,
+   "prefs": [
+    196,
+    157,
+    148
+   ]
+  },
+  {
+   "id": "E015",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 0,
+   "actual": 200,
+   "prefs": [
+    162,
+    196,
+    136
+   ]
+  },
+  {
+   "id": "E016",
+   "carrera": "ICCI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 196,
+   "prefs": [
+    157
+   ]
+  },
+  {
+   "id": "E017",
+   "carrera": "ICI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 0,
+   "actual": 196,
+   "prefs": [
+    164,
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E018",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 205,
+   "prefs": [
+    146,
+    195,
+    196
+   ]
+  },
+  {
+   "id": "E019",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 1,
+   "actual": 205,
+   "prefs": [
+    205,
+    196
+   ]
+  },
+  {
+   "id": "E020",
+   "carrera": "ICI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 0,
+   "actual": 205,
+   "prefs": [
+    148,
+    141
+   ]
+  },
+  {
+   "id": "E021",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 1,
+   "actual": 145,
+   "prefs": []
+  },
+  {
+   "id": "E022",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 0,
+   "actual": 145,
+   "prefs": [
+    164,
+    148
+   ]
+  },
+  {
+   "id": "E023",
+   "carrera": "ITI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 1,
+   "actual": 145,
+   "prefs": [
+    145,
+    199,
+    143
+   ]
+  },
+  {
+   "id": "E024",
+   "carrera": "ICI",
+   "ppa": 5.9,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.8167,
+   "theta": 0.1833,
+   "fijado": 0,
+   "actual": 134,
+   "prefs": [
+    145,
+    148,
+    196
+   ]
+  },
+  {
+   "id": "E025",
+   "carrera": "ITI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 1,
+   "actual": 134,
+   "prefs": [
+    153,
+    149
+   ]
+  },
+  {
+   "id": "E026",
+   "carrera": "ICI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 0,
+   "actual": 134,
+   "prefs": [
+    157,
+    150
+   ]
+  },
+  {
+   "id": "E027",
+   "carrera": "ICI",
+   "ppa": 5.8,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.8,
+   "theta": 0.2,
+   "fijado": 0,
+   "actual": 141,
+   "prefs": [
+    152,
+    148
+   ]
+  },
+  {
+   "id": "E028",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 1,
+   "actual": 141,
+   "prefs": [
+    141,
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E029",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 135,
+   "prefs": [
+    196
+   ]
+  },
+  {
+   "id": "E030",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 135,
+   "prefs": [
+    157
+   ]
+  },
+  {
+   "id": "E031",
+   "carrera": "ITI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 135,
+   "prefs": [
+    199,
+    153
+   ]
+  },
+  {
+   "id": "E032",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 1,
+   "actual": 143,
+   "prefs": [
+    136,
+    195,
+    134
+   ]
+  },
+  {
+   "id": "E033",
+   "carrera": "ICI",
+   "ppa": 5.0,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6667,
+   "theta": 0.3333,
+   "fijado": 1,
+   "actual": 143,
+   "prefs": []
+  },
+  {
+   "id": "E034",
+   "carrera": "ICCI",
+   "ppa": 5.0,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6667,
+   "theta": 0.3333,
+   "fijado": 1,
+   "actual": 143,
+   "prefs": [
+    143,
+    196,
+    164
+   ]
+  },
+  {
+   "id": "E035",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 199,
+   "prefs": [
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E036",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 199,
+   "prefs": [
+    164,
+    148
+   ]
+  },
+  {
+   "id": "E037",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 199,
+   "prefs": [
+    157,
+    196,
+    134
+   ]
+  },
+  {
+   "id": "E038",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 158,
+   "prefs": [
+    196,
+    199,
+    147
+   ]
+  },
+  {
+   "id": "E039",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 158,
+   "prefs": [
+    134,
+    141
+   ]
+  },
+  {
+   "id": "E040",
+   "carrera": "ICCI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 1,
+   "actual": 158,
+   "prefs": [
+    196,
+    195
+   ]
+  },
+  {
+   "id": "E041",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 1,
+   "actual": 159,
+   "prefs": [
+    196
+   ]
+  },
+  {
+   "id": "E042",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 1,
+   "actual": 159,
+   "prefs": [
+    157,
+    196,
+    141
+   ]
+  },
+  {
+   "id": "E043",
+   "carrera": "ICCI",
+   "ppa": 4.8,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6333,
+   "theta": 0.3667,
+   "fijado": 1,
+   "actual": 159,
+   "prefs": [
+    196
+   ]
+  },
+  {
+   "id": "E044",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 1,
+   "actual": 198,
+   "prefs": [
+    134,
+    135
+   ]
+  },
+  {
+   "id": "E045",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 0,
+   "actual": 198,
+   "prefs": [
+    152,
+    134,
+    195
+   ]
+  },
+  {
+   "id": "E046",
+   "carrera": "ICCI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 1,
+   "actual": 198,
+   "prefs": [
+    199,
+    142
+   ]
+  },
+  {
+   "id": "E047",
+   "carrera": "ITI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 1,
+   "actual": 201,
+   "prefs": [
+    145,
+    165,
+    198
+   ]
+  },
+  {
+   "id": "E048",
+   "carrera": "ICCI",
+   "ppa": 5.0,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6667,
+   "theta": 0.3333,
+   "fijado": 0,
+   "actual": 201,
+   "prefs": [
+    199,
+    142
+   ]
+  },
+  {
+   "id": "E049",
+   "carrera": "ICCI",
+   "ppa": 5.0,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6667,
+   "theta": 0.3333,
+   "fijado": 1,
+   "actual": 149,
+   "prefs": [
+    149,
+    199
+   ]
+  },
+  {
+   "id": "E050",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 1,
+   "actual": 149,
+   "prefs": [
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E051",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 149,
+   "prefs": [
+    157,
+    165,
+    164
+   ]
+  },
+  {
+   "id": "E052",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 156,
+   "prefs": [
+    196,
+    142,
+    195
+   ]
+  },
+  {
+   "id": "E053",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 0,
+   "actual": 156,
+   "prefs": [
+    145,
+    196,
+    150
+   ]
+  },
+  {
+   "id": "E054",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 0,
+   "actual": 156,
+   "prefs": [
+    196
+   ]
+  },
+  {
+   "id": "E055",
+   "carrera": "ITI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 133,
+   "prefs": [
+    134,
+    142
+   ]
+  },
+  {
+   "id": "E056",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 133,
+   "prefs": [
+    164,
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E057",
+   "carrera": "ICCI",
+   "ppa": 5.1,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6833,
+   "theta": 0.3167,
+   "fijado": 0,
+   "actual": 133,
+   "prefs": [
+    165,
+    152,
+    149
+   ]
+  },
+  {
+   "id": "E058",
+   "carrera": "ICCI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 1,
+   "actual": 153,
+   "prefs": [
+    142,
+    199
+   ]
+  },
+  {
+   "id": "E059",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 153,
+   "prefs": [
+    157,
+    150
+   ]
+  },
+  {
+   "id": "E060",
+   "carrera": "ICI",
+   "ppa": 5.7,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7833,
+   "theta": 0.2167,
+   "fijado": 1,
+   "actual": 153,
+   "prefs": [
+    196,
+    162
+   ]
+  },
+  {
+   "id": "E061",
+   "carrera": "ICI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 0,
+   "actual": 162,
+   "prefs": [
+    164,
+    196,
+    149
+   ]
+  },
+  {
+   "id": "E062",
+   "carrera": "ITI",
+   "ppa": 5.7,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7833,
+   "theta": 0.2167,
+   "fijado": 0,
+   "actual": 162,
+   "prefs": [
+    135
+   ]
+  },
+  {
+   "id": "E063",
+   "carrera": "ICI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 0,
+   "actual": 162,
+   "prefs": [
+    149,
+    164,
+    162
+   ]
+  },
+  {
+   "id": "E064",
+   "carrera": "ICI",
+   "ppa": 5.8,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.8,
+   "theta": 0.2,
+   "fijado": 1,
+   "actual": 152,
+   "prefs": [
+    152,
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E065",
+   "carrera": "ICCI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 0,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 152,
+   "prefs": [
+    196,
+    145
+   ]
+  },
+  {
+   "id": "E066",
+   "carrera": "ICI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 1,
+   "actual": 152,
+   "prefs": [
+    152,
+    148,
+    196
+   ]
+  },
+  {
+   "id": "E067",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 148,
+   "prefs": [
+    146,
+    145
+   ]
+  },
+  {
+   "id": "E068",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 0,
+   "actual": 148,
+   "prefs": [
+    165,
+    196
+   ]
+  },
+  {
+   "id": "E069",
+   "carrera": "ICCI",
+   "ppa": 5.1,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6833,
+   "theta": 0.3167,
+   "fijado": 1,
+   "actual": 148,
+   "prefs": [
+    152,
+    165
+   ]
+  },
+  {
+   "id": "E070",
+   "carrera": "ICCI",
+   "ppa": 4.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6,
+   "theta": 0.4,
+   "fijado": 0,
+   "actual": 147,
+   "prefs": [
+    148,
+    135
+   ]
+  },
+  {
+   "id": "E071",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 147,
+   "prefs": [
+    153,
+    199
+   ]
+  },
+  {
+   "id": "E072",
+   "carrera": "ITI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 147,
+   "prefs": [
+    142,
+    145
+   ]
+  },
+  {
+   "id": "E073",
+   "carrera": "ICCI",
+   "ppa": 5.395,
+   "ppa_imputado": 1,
+   "practica": 1,
+   "p": 0.7325,
+   "theta": 0.2675,
+   "fijado": 1,
+   "actual": 157,
+   "prefs": [
+    157,
+    196,
+    162
+   ]
+  },
+  {
+   "id": "E074",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 1,
+   "actual": 157,
+   "prefs": [
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E075",
+   "carrera": "ITI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 0,
+   "actual": 157,
+   "prefs": [
+    141,
+    157
+   ]
+  },
+  {
+   "id": "E076",
+   "carrera": "ICI",
+   "ppa": 6.0,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.8333,
+   "theta": 0.1667,
+   "fijado": 0,
+   "actual": 136,
+   "prefs": [
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E077",
+   "carrera": "ITI",
+   "ppa": 5.7,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7833,
+   "theta": 0.2167,
+   "fijado": 0,
+   "actual": 136,
+   "prefs": [
+    196,
+    143,
+    165
+   ]
+  },
+  {
+   "id": "E078",
+   "carrera": "ICI",
+   "ppa": 5.7,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7833,
+   "theta": 0.2167,
+   "fijado": 0,
+   "actual": 136,
+   "prefs": [
+    164,
+    195
+   ]
+  },
+  {
+   "id": "E079",
+   "carrera": "ICCI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 142,
+   "prefs": [
+    145,
+    153,
+    149
+   ]
+  },
+  {
+   "id": "E080",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 142,
+   "prefs": [
+    196
+   ]
+  },
+  {
+   "id": "E081",
+   "carrera": "ICI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 1,
+   "actual": 142,
+   "prefs": [
+    152,
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E082",
+   "carrera": "ICI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 197,
+   "prefs": [
+    205,
+    152,
+    196
+   ]
+  },
+  {
+   "id": "E083",
+   "carrera": "ICCI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 197,
+   "prefs": [
+    150,
+    134,
+    135
+   ]
+  },
+  {
+   "id": "E084",
+   "carrera": "ICCI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 1,
+   "actual": 203,
+   "prefs": []
+  },
+  {
+   "id": "E085",
+   "carrera": "ICCI",
+   "ppa": 5.7,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7833,
+   "theta": 0.2167,
+   "fijado": 1,
+   "actual": 203,
+   "prefs": []
+  },
+  {
+   "id": "E086",
+   "carrera": "ICCI",
+   "ppa": 6.0,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.8333,
+   "theta": 0.1667,
+   "fijado": 1,
+   "actual": 204,
+   "prefs": []
+  },
+  {
+   "id": "E087",
+   "carrera": "ICCI",
+   "ppa": 6.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.8667,
+   "theta": 0.1333,
+   "fijado": 1,
+   "actual": 204,
+   "prefs": []
+  },
+  {
+   "id": "E088",
+   "carrera": "ITI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 1,
+   "actual": 167,
+   "prefs": [
+    135
+   ]
+  },
+  {
+   "id": "E089",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 1,
+   "actual": 167,
+   "prefs": [
+    148,
+    141
+   ]
+  },
+  {
+   "id": "E090",
+   "carrera": "ICI",
+   "ppa": 5.7,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7833,
+   "theta": 0.2167,
+   "fijado": 0,
+   "actual": 167,
+   "prefs": [
+    157,
+    164,
+    196
+   ]
+  },
+  {
+   "id": "E091",
+   "carrera": "ICI",
+   "ppa": 5.2,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7,
+   "theta": 0.3,
+   "fijado": 0,
+   "actual": 195,
+   "prefs": [
+    157,
+    196,
+    164
+   ]
+  },
+  {
+   "id": "E092",
+   "carrera": "ICI",
+   "ppa": 5.1,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.6833,
+   "theta": 0.3167,
+   "fijado": 1,
+   "actual": 195,
+   "prefs": [
+    157,
+    196
+   ]
+  },
+  {
+   "id": "E093",
+   "carrera": "ICI",
+   "ppa": 5.1,
+   "ppa_imputado": 0,
+   "practica": 0,
+   "p": 0.6833,
+   "theta": 0.3167,
+   "fijado": 0,
+   "actual": 195,
+   "prefs": [
+    135,
+    142,
+    165
+   ]
+  },
+  {
+   "id": "E094",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 0,
+   "actual": 161,
+   "prefs": [
+    199,
+    141,
+    195
+   ]
+  },
+  {
+   "id": "E095",
+   "carrera": "ICI",
+   "ppa": 5.3,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7167,
+   "theta": 0.2833,
+   "fijado": 1,
+   "actual": 161,
+   "prefs": [
+    157,
+    196,
+    199
+   ]
+  },
+  {
+   "id": "E096",
+   "carrera": "ICCI",
+   "ppa": 5.1,
+   "ppa_imputado": 0,
+   "practica": 0,
+   "p": 0.6833,
+   "theta": 0.3167,
+   "fijado": 0,
+   "actual": 161,
+   "prefs": [
+    135
+   ]
+  },
+  {
+   "id": "E097",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 202,
+   "prefs": [
+    145,
+    199,
+    142
+   ]
+  },
+  {
+   "id": "E098",
+   "carrera": "ICI",
+   "ppa": 5.5,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.75,
+   "theta": 0.25,
+   "fijado": 0,
+   "actual": 202,
+   "prefs": [
+    148,
+    164,
+    196
+   ]
+  },
+  {
+   "id": "E099",
+   "carrera": "ICI",
+   "ppa": 5.6,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7667,
+   "theta": 0.2333,
+   "fijado": 0,
+   "actual": 165,
+   "prefs": [
+    157,
+    196,
+    199
+   ]
+  },
+  {
+   "id": "E100",
+   "carrera": "ICCI",
+   "ppa": 5.4,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7333,
+   "theta": 0.2667,
+   "fijado": 0,
+   "actual": 165,
+   "prefs": [
+    145,
+    162
+   ]
+  },
+  {
+   "id": "E101",
+   "carrera": "ICI",
+   "ppa": 5.7,
+   "ppa_imputado": 0,
+   "practica": 1,
+   "p": 0.7833,
+   "theta": 0.2167,
+   "fijado": 0,
+   "actual": 165,
+   "prefs": [
+    148,
+    152,
+    196
+   ]
+  }
+ ]
+}
